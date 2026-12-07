@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-50: #effcf8;
+  --color-brand-100: #d7f5eb;
+  --color-brand-200: #b1eadb;
+  --color-brand-300: #7dd9c7;
+  --color-brand-400: #4bc4b0;
+  --color-brand-500: #0d8c80;
+  --color-brand-600: #087c72;
+  --color-brand-700: #08645e;
+  --color-brand-800: #104f4d;
+  --color-brand-900: #12363b;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@import "./styles/base.css" layer(base);
+@import "./styles/navbar.css" layer(components);
+@import "./styles/public.css" layer(components);
+@import "./styles/auth.css" layer(components);
+@import "./styles/dashboard.css";
